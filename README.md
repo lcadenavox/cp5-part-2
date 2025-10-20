@@ -42,3 +42,5 @@ Tema: **Sistema de gerenciamento de produtos para um mercado express** (meias, f
 - **USER:** pode apenas visualizar os produtos.
 
 ---
+
+IDE - Intelli J
